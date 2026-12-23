@@ -1,0 +1,10 @@
+id,memo,EAT_Source,EAT_Record,EAT_Status,EAT_Count,EAT_Value
+0007,"青, 白",input-a.csv,2,MATCH,2,月
+0008,候補が複数,input-a.csv,3,AMBIGUOUS,1,
+0009,未登録,input-a.csv,4,NOT_FOUND,1,
+,空欄,input-a.csv,5,BLANK_KEY,0,
+0007,別のファイルにも同じID,input-b.csv,2,MATCH,2,月
+00012345678901234567,"一行目
+二行目",input-b.csv,3,MATCH,1,空
+A1,"He said ""OK""",input-b.csv,4,MATCH,1,風
+a1,,input-b.csv,5,NOT_FOUND,1,
